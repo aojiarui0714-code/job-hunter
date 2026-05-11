@@ -1,0 +1,40 @@
+{
+  "_description": "Copy this file to ../config/preferences.json and edit to your needs",
+
+  "targetRoles": [
+    "[e.g., AI Product Manager, Brand Marketing, Software Engineer]"
+  ],
+  "targetIndustries": [
+    "[e.g., AI, Fintech, E-commerce, Health Tech]"
+  ],
+
+  "location": {
+    "current": "[Your city, country]",
+    "openTo": ["domestic", "international"],
+    "onsiteRequired": false,
+    "notes": "[Any location constraints]"
+  },
+
+  "experienceLevel": "entry-level (0-2 years)",
+
+  "dealBreakers": [
+    "[e.g., Outsourcing companies, Pure sales roles, 996 culture]"
+  ],
+
+  "outputLanguage": "bilingual",
+  "outputSections": [
+    "job-analysis",
+    "match-matrix",
+    "self-introduction",
+    "resume-tuning",
+    "cover-letter",
+    "interview-prep",
+    "gap-analysis"
+  ],
+
+  "selfIntroStyle": {
+    "length": "medium (~2 minutes spoken)",
+    "tone": "professional but warm",
+    "structure": "hook → background → key capabilities → why this company → close"
+  }
+}
